@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#works">My Works</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="pfp.gif" alt="Profile Picture" class="profile-pic">
+        <h1>Hey, I'm Sophia Louise.</h1>
+        <p>—— An aspiring Filmaker & Web Developer</p>
+    </section>
+
+    <section id="about">
+        <h2 class="h2">Who am I?</h2>
+        <p class="p">Hi, I'm Peter Park- wait no...I'm Sophia Louise, an OBSA student who enjoys coding and other lessons reated to ICT. To be more specific, I'm an aspiring film maker who has a passion for movie making </p>
+
+        <iframe src="https://drive.google.com/file/d/1YPZvQ0i_sXKIU_7-hZec-JYVx2ylm1e9/preview" width="640" height="420" allow="autoplay" allowfullscreen></iframe>
+
+        <p style="font-style: italic;">Find out more about me through the video above!</p>
+    </section>
+
+    <section id="works">
+        <h2 class="h2">My Works</h2>
+        <div class="works-gallery">
+            <div class="work-item">
+                <a href="https://tinyurl.com/Q1Drill1Sample" target="blank">
+                <img src="slamboard.jpg" alt="Sample Work" style="width:150px;height:150px; margin:auto; display: block;">
+                </a>
+                <p style="text-align: center" class="formtitle">My Personal Slambook</p>
+            </div>
+            <div class="work-item">
+                <ul>
+                    <li>✔ HTML & CSS Projects</li>
+                    <li>✔ Personal Blog</li>
+                    <li>✔ School Portfolio</li>
+                </ul>
+            </div>
+
+            <div class="work-item">
+                <a href="https://tinyurl.com/4nuz5s82" target="blank">
+                <img src="top4.jpg" alt="Sample Work" style="width:150px;height:150px; margin:auto; display: block;">
+                </a>
+                <p style="text-align: center;" class="formtitle"> My Top 3 Best Movie</p>
+            </div>
+            <div class="work-item">
+                <ul>
+                    <li>✔ HTML & CSS Projects</li>
+                    <li>✔ HTML Forms</li>
+                    <li>✔ List, Links, and Images</li>
+                </ul>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+    <section id="contact">
+        <h2 class="h2">Contact Me</h2>
+        <div class="form-container">
+                <form>
+                <!-- Input Fields -->
+                <label class="formtitle" for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="ilovethesmiths" required>
+                <br>
+                <label class="formtitle" for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="ilovethesmiths@gmail.com" required>
+
+                <br>
+                
+                <label class="formtitle">How did you find me?</label>
+
+                <div class="radio-group">
+                    <input type="radio" id="rate1" name="rating" value="1" required>
+                    <label for="rate1">Instagram</label>
+
+                    <input type="radio" id="rate2" name="rating" value="2">
+                    <label for="rate2">Tiktok</label>
+
+                    <input type="radio" id="rate3" name="rating" value="3">
+                    <label for="rate3">Friends</label>
+                </div>
+
+                <br>
+                <br>
+                    <!-- Checkbox -->
+                <label class="formtitle">Services Interested In:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="action" name="genre" value="Action">
+                    <label for="action">Personal Assistant</label>
+
+                    <input type="checkbox" id="comedy" name="genre" value="Comedy">
+                    <label for="comedy">Producing/label>
+
+                    <input type="checkbox" id="drama" name="genre" value="Drama">
+                    <label for="drama">Video Editing</label>
+                </div>
+                <br>
+                <br>
+
+                <!-- Select -->
+                <label class="formtitle" for="platform"> Rate my Portfolio</label>
+                <select id="platform" name="platform" required>
+                    <option value="">Rate me!</option>
+                    <option value="1">✦</option>
+                    <option value="2">✦✦</option>
+                    <option value="3">✦✦✦</option>
+                    <option value="4">✦✦✦✦</option>
+                    <option value="5">✦✦✦✦✦</option>
+                </select>
+                
+                <br>
+                <br>
+                <label class="formtitle" for="reason"> Any Feedback?</label>
+                <textarea id="reason" name="reason" rows="4" placeholder="… oh mother, I can feel he soil falling over my head. see, the sea wants to take me, the knife wants to slit me...do you think you can help me?" required></textarea>
+                <br>
+
+                <!-- Submit -->
+                <button type="submit"> Submit</button>
+                </form>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        <p style="color: ">&copy; 2025 ilovethesmiths. All rights reserved.</p>
+    </footer>
+</body>
+</html>
